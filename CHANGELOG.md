@@ -1,4 +1,8 @@
-## [Unreleased](https://github.com/faissaloux/pest-plugin-inside/compare/v1.11.0...main)
+## [Unreleased](https://github.com/faissaloux/pest-plugin-inside/compare/v1.12.0...main)
+
+## [v1.12.0](https://github.com/faissaloux/pest-plugin-inside/compare/v1.11.0...v1.12.0) - 2026-12-07
+### Added
+* `php8.6` support by [@faissaloux](https://github.com/faissaloux) in https://github.com/faissaloux/pest-plugin-inside/pull/27
 
 ## [v1.11.0](https://github.com/faissaloux/pest-plugin-inside/compare/v1.10.0...v1.11.0) - 2026-05-24
 ### Added
